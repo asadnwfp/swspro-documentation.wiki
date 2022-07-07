@@ -50,17 +50,17 @@ Swspro is used as taxcms for German taxing.
 * [swsdb/](https://github.com/asadnwfp/swspro-documentation/wiki/Swsdb)
 
 ### List of files in Misc:
-* businessArea.js
-* controlsoverview-rollForward.js
-* gCalcs.js
-* globalConfigs.js
-* globalFile.js
-* risksoverview-rollForward.js
-* rollForward-calculations.js
+* [businessArea.js](https://github.com/asadnwfp/swspro-documentation/wiki/BusinessArea)
+* [controlsoverview-rollForward.js](https://github.com/asadnwfp/swspro-documentation/wiki/Controlsoverview-RollForward)
+* [gCalcs.js](https://github.com/asadnwfp/swspro-documentation/wiki/GCalcs)
+* [globalConfigs.js](https://github.com/asadnwfp/swspro-documentation/wiki/GlobalConfigs)
+* [globalFile.js](https://github.com/asadnwfp/swspro-documentation/wiki/GlobalFile)
+* [risksoverview-rollForward.js](https://github.com/asadnwfp/swspro-documentation/wiki/Risksoverview-RollForward)
+* [rollForward-calculations.js](https://github.com/asadnwfp/swspro-documentation/wiki/RollForward-Calculations)
 
 ### List of files in template:
-* audicon.jpg  
-* import.html  
-* importview.jpg  
-* schuellermann.jpg  
-* template.html
+* [audicon.jpg](https://github.com/asadnwfp/swspro-documentation/wiki/Audicon)
+* [import.html](https://github.com/asadnwfp/swspro-documentation/wiki/Import.html)
+* [importview.jpg](https://github.com/asadnwfp/swspro-documentation/wiki/Importview)
+* [schuellermann.jpg](https://github.com/asadnwfp/swspro-documentation/wiki/Schuellermann)
+* [template.html](https://github.com/asadnwfp/swspro-documentation/wiki/Template.html)
