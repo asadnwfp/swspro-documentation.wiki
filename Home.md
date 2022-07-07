@@ -3,19 +3,19 @@ Welcome to the swspro-documentation wiki!
 Swspro is used as taxcms for German taxing.
 
 ### The Folder Structure:
-* banner.jpg
-* collaborate.js
-* collaborate.json
-* css
-* forms/
-* global.css
-* icon.svg
-* misc/
-* product.json
-* style-cdn-
-* style-cdn.
-* template/
-* welcomeCard.js
+* [banner.jpg](https://github.com/asadnwfp/swspro-documentation/wiki/Banner)
+* [collaborate.js](https://github.com/asadnwfp/swspro-documentation/wiki/Collaborate)
+* [collaborate.json](https://github.com/asadnwfp/swspro-documentation/wiki/Collaborate)
+* [css](https://github.com/asadnwfp/swspro-documentation/wiki/Css)
+* [forms/](https://github.com/asadnwfp/swspro-documentation/wiki/Forms)
+* [global.css](https://github.com/asadnwfp/swspro-documentation/wiki/Global)
+* [icon.svg](https://github.com/asadnwfp/swspro-documentation/wiki/Icon.svg)
+* [misc/](https://github.com/asadnwfp/swspro-documentation/wiki/Misc)
+* [product.json](https://github.com/asadnwfp/swspro-documentation/wiki/Product)
+* [style-cdn-](https://github.com/asadnwfp/swspro-documentation/wiki/Style-cdn-)
+* [style-cdn.](https://github.com/asadnwfp/swspro-documentation/wiki/Style-cdn.)
+* [template/](https://github.com/asadnwfp/swspro-documentation/wiki/Template)
+* [welcomeCard.js](https://github.com/asadnwfp/swspro-documentation/wiki/WelcomeCard)
 
 ### The list of files project files in forms are:
 * [assigned-overivew](https://github.com/asadnwfp/swspro-documentation/wiki/Assigned-Overview)
