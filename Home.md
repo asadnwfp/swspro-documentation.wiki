@@ -1,3 +1,7 @@
+<!-- https://www.growingwiththeweb.com/2016/07/enabling-pull-requests-on-github-wikis.html -->
+<!-- https://stackoverflow.com/questions/10642928/how-to-pull-request-a-wiki-page-on-github -->
+<!-- check the link above to move wikis using pull request. -->
+
 Welcome to the swspro-documentation wiki!
 
 Swspro is used as taxcms for German taxing.
