@@ -1,0 +1,1 @@
+**"Business Area"** form is used to define the business fields. By default its an empty table in non editable format. A user need to press the **"Bearbeiten"** button and then **"Bearbeitungsmodus"**, the table will now show the plus button to add rows and write something in the fields. A user can create as many rows as he want.
