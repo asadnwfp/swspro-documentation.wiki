@@ -1,0 +1,1 @@
+This is also a simple form that basically holds the two icons as a footer.
