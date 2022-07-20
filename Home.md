@@ -10,8 +10,8 @@ To know more about the API, follow the link to [API Documentation](https://asadn
 
 ### The Folder Structure:
 * [banner.jpg](https://github.com/asadnwfp/swspro-documentation/wiki/Banner)
-* [collaborate.js](https://github.com/asadnwfp/swspro-documentation/wiki/Collaborate)
-* [collaborate.json](https://github.com/asadnwfp/swspro-documentation/wiki/Collaborate)
+* [collaborate.js](https://github.com/asadnwfp/swspro-documentation/wiki/Collaborate-js)
+* [collaborate.json](https://github.com/asadnwfp/swspro-documentation/wiki/Collaborate-json)
 * [css](https://github.com/asadnwfp/swspro-documentation/wiki/Css)
 * [forms/](https://github.com/asadnwfp/swspro-documentation/wiki/Forms)
 * [global.css](https://github.com/asadnwfp/swspro-documentation/wiki/Global)
