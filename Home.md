@@ -8,6 +8,8 @@ Swspro is used as taxcms for German taxing.
 
 To know more about the API, follow the link to [API Documentation](https://asadnwfp.github.io/swspro-documentation/).
 
+To Follow SE Builder Documentation from Caseware follow this [link.](https://developers.caseware.com/developers_content/v1/Get-started-with-SE-Builder/Get-started-with-SE-Builder.htm)
+
 ### The Folder Structure:
 * [banner.jpg](https://github.com/asadnwfp/swspro-documentation/wiki/Banner)
 * [collaborate.js](https://github.com/asadnwfp/swspro-documentation/wiki/Collaborate-js)
