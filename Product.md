@@ -1,0 +1,1 @@
+Main file for the engagement. Here you can decide on features which features you want to add or remove from the product. More details about this file can be found [here](https://eu.casewarecloud.com/de-se-develop/p/documentation/cloud/Content/Reference/SE/tutorial-configure-your-se-product.html)
